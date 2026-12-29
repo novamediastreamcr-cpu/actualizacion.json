@@ -1,9 +1,9 @@
 {
   "appName": "MX IPTV BETA",
-  "version": "1.2",
-  "versionCode": 3,
-  "downloadUrl": "https://github.com/novamediastreamcr-cpu/actualizacion.json/releases/download/v1.2/MX.IPTV.BETA.apk",
+  "version": "1.3",
+  "versionCode": 4,
+  "downloadUrl": "https://github.com/novamediastreamcr-cpu/actualizacion.json/releases/download/V1.3/MX.IPTV.BETA.apk",
   "updateRequired": false,
-  "releaseNotes": "Prueba de descarga interna e instalación automática de actualizaciones. Mejoras y optimizaciones.",
+  "releaseNotes": "Mejoras y optimizaciones. Prueba del sistema de descarga interna de actualizaciones.",
   "lastUpdated": "2026-12-28"
 }
