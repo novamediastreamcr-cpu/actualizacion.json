@@ -1,9 +1,9 @@
 {
   "appName": "MX IPTV BETA",
-  "version": "1.1",
-  "versionCode": 2,
-  "downloadUrl": "https://www.mediafire.com/",
+  "version": "1.0",
+  "versionCode": 1,
+  "downloadUrl": "PENDIENTE",
   "updateRequired": false,
-  "releaseNotes": "Prueba del sistema de actualizaciones de MX IPTV BETA.",
+  "releaseNotes": "Primera versión oficial de MX IPTV BETA.",
   "lastUpdated": "2026-12-28"
 }
